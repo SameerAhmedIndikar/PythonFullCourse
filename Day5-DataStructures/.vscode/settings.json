@@ -1,0 +1,31 @@
+{
+    "python.analysis.aiCodeActions": {
+
+
+        "generateDocstring": true,
+
+
+    },
+    "files.trimTrailingWhitespace": true,
+    "github.copilot.advanced": {
+        "generateDocstring": true,
+        "addMissingImports": true,
+        "addMissingTypeHints": true,
+        "addMissingReturnTypes": true,
+        "addMissingRaises": true,
+        "addMissingDocstrings": true,
+        "addMissingTypeAnnotations": true,
+        "addMissingFunctionAnnotations": true,
+        "addMissingClassAnnotations": true,
+        "addMissingModuleAnnotations": true,
+        "addMissingEnumAnnotations": true,
+        "addMissingPropertyAnnotations": true,
+        "addMissingMethodAnnotations": true,
+        "addMissingVariableAnnotations": true,
+        "addMissingArgumentAnnotations": true,
+        "addMissingParameterAnnotations": true,
+        "addMissingAttributeAnnotations": true,
+        "addMissingFieldAnnotations": true,
+
+    }
+}

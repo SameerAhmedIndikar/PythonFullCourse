@@ -1,0 +1,53 @@
+<<<<<<< import os
+import os
+=======
+import os
+# Importing standard libraries for directory operations, date/time, and random number generation
+>>>>>>> REPLACE
+
+<<<<<<< def show_current_directory():
+def show_current_directory():
+=======
+def show_current_directory():
+    # Function to print the current working directory
+>>>>>>> REPLACE
+
+<<<<<<< print("H1")
+print("H1")
+=======
+print("H1")  # This print runs on import or direct execution
+>>>>>>> REPLACE
+
+<<<<<<< def show_current_date():
+def show_current_date():
+=======
+def show_current_date():
+    # Function to print the current date and time
+>>>>>>> REPLACE
+
+<<<<<<< print("H2")
+print("H2")
+=======
+print("H2")  # This print runs on import or direct execution
+>>>>>>> REPLACE
+
+<<<<<<< def random_number():
+def random_number():
+=======
+def random_number():
+    # Function to print a random number between 1 and 10
+>>>>>>> REPLACE
+
+<<<<<<< print("H3")
+print("H3")
+=======
+print("H3")  # This print runs on import or direct execution
+>>>>>>> REPLACE
+
+<<<<<<< if __name__ == "__main__":
+if __name__ == "__main__":
+=======
+# The following block runs only when this script is executed directly,
+# not when imported as a module in another script.
+if __name__ == "__main__":
+    # Call the functions only when running this script directly
